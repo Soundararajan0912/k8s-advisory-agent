@@ -1,0 +1,30 @@
+image:
+  repository: your-registry/k8s-agent
+  tag: latest
+  pullPolicy: IfNotPresent
+
+replicaCount: 1
+
+service:
+  type: ClusterIP
+  port: 8080
+
+env: {}
+  # AZURE_API_KEY: ""
+  # AZURE_API_BASE: ""
+  # AZURE_API_VERSION: "2024-08-01-preview"
+resources: {}
+
+rbac:
+  create: true
+
+serviceAccount:
+  name: ""
+
+podAnnotations: {}
+
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}

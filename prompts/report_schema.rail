@@ -1,0 +1,67 @@
+<rail version="0.1">
+<output>
+  <object name="cluster_report">
+    <list name="app_errors">
+      <object>
+        <string name="component"/>
+        <string name="issue"/>
+        <string name="severity"/>
+        <string name="recommendation"/>
+      </object>
+    </list>
+    <list name="infra_issues">
+      <object>
+        <string name="component"/>
+        <string name="issue"/>
+        <string name="severity"/>
+        <string name="recommendation"/>
+      </object>
+    </list>
+    <list name="foresee_issues">
+      <object>
+        <string name="risk"/>
+        <string name="impact"/>
+        <string name="likelihood"/>
+        <string name="mitigation"/>
+      </object>
+    </list>
+    <list name="security_recommendations">
+      <object>
+        <string name="area"/>
+        <string name="finding"/>
+        <string name="recommendation"/>
+      </object>
+    </list>
+    <list name="scaling_recommendations">
+      <object>
+        <string name="workload"/>
+        <string name="current"/>
+        <string name="suggestion"/>
+        <string name="rationale"/>
+      </object>
+    </list>
+    <list name="cost_optimizations">
+      <object>
+        <string name="resource"/>
+        <string name="issue"/>
+        <string name="suggestion"/>
+        <string name="savings_estimate"/>
+      </object>
+    </list>
+    <list name="fix_plan">
+      <object>
+        <string name="priority"/>
+        <string name="action"/>
+        <string name="owner"/>
+        <string name="eta"/>
+      </object>
+    </list>
+    <string name="data_gaps"/>
+  </object>
+</output>
+<prompt>
+  {{system_prompt}}
+  {{user_instructions}}
+  Cluster Raw Data Start\n{{raw_data}}\nCluster Raw Data End
+</prompt>
+</rail>
